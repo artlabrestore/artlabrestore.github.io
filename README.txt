@@ -36,3 +36,13 @@ ARTLAB Restore 무료 홈페이지 파일
 - 인증/제품: 레텍코리아 인증점, 레텍 제품만 사용, 순정 질감과 색상 최대한 재현 목표
 - 플레이스 대표 키워드 5개: 광주시트복원, 광주핸들복원, 광주내장재복원, 광주실내복원, 광주가죽복원
 - 편의시설 및 서비스 영역은 캡처 하단이 잘려 있어 구체 항목을 확인하지 못함.
+
+
+[추가된 작업 사진]
+- assets/steering-wheel-before-after.jpg
+- assets/dashboard-before-after.jpg
+- assets/seat-bolster-before-after.jpg
+- assets/interior-color-restoration.jpg
+- assets/perforated-seat-before-after.jpg
+- assets/center-console-before-after.jpg
+작업 전·후 사진은 원본에 함께 배치된 비교 이미지 형태로 홈페이지 작업 사례 영역에 표시됩니다.
